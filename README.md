@@ -1,19 +1,16 @@
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=ankit-verse07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F312977983%3Fu%3D3974183d132465923dcdee5b8df878cae3bfd8a7%26v%3D4" alt="Ankit Prajapati profile banner" />
+</p>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ankit%20Prajapati&fontSize=50&fontColor=ffffff&fontAlignY=38)
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=550&lines=IT+Student;Learning+C%2B%2B+and+Python;Networking+and+Cybersecurity;Web+Development)
-
-</div>
-
----
+<p align="center"><b>B.Tech IT Student | Cybersecurity &amp; Web Development Enthusiast | Aspiring Software Developer</b></p>
 
 ## 👨‍💻 About Me
 
-- 🎓 First-year **B.Tech Information Technology** student
-- 🏫 **Guru Nanak Dev Engineering College**
-- 📍 Ludhiana, Punjab
+- 🎓 Information Technology undergraduate at **Guru Nanak Dev Engineering College, Ludhiana**
 - 💻 Currently learning **C++** and **Python**
+- 🧠 Strengthening programming fundamentals and logical thinking
+- 🔍 Curious about how digital systems work
+- ⚡ **Stay curious. Keep learning. Build. Innovate. Secure.**
 
 ## 🎯 Areas of Interest
 
@@ -23,66 +20,23 @@
 
 ## 🛠️ Tech Stack
 
-**💻 Languages**
-
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**⚙️ Tools**
-
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📫 Connect With Me
+## 🤝 Beyond Code
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ankit%20Prajapati&fontSize=50&fontColor=ffffff&fontAlignY=38)
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=550&lines=IT+Student;Learning+C%2B%2B+and+Python;Networking+and+Cybersecurity;Web+Development)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 First-year **B.Tech Information Technology** student
-- 🏫 **Guru Nanak Dev Engineering College**
-- 📍 Ludhiana, Punjab
-- 💻 Currently learning **C++** and **Python**
-
-## 🎯 Areas of Interest
-
-| 🌐 Networking | 🔐 Cybersecurity | 🖥️ Web Development | 🧩 Problem Solving |
-|:---:|:---:|:---:|:---:|
-| How systems connect | How systems stay secure | How websites work | Data Structures and Algorithms |
-
-## 🛠️ Tech Stack
-
-**💻 Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**⚙️ Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- 🌱 **Volunteer**, National Service Scheme (Sep 2026 to present)
+- ✍️ **Creative Team**, English Club (Sep 2026 to present)
 
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ankit-prajapati-02a6b7429)
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ankit-verse07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F312977983%3Fu%3D3974183d132465923dcdee5b8df878cae3bfd8a7%26v%3D4" alt="Ankit Prajapati social banner" />
+</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
 
-</div>
-)
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
-
-</div>
