@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Information Technology undergraduate at **Guru Nanak Dev Engineering College, Ludhiana**
-- 💻 Currently learning **C++** and **Python**
+- 💻  **C++** and **Python**
 - 🧠 Strengthening programming fundamentals and logical thinking
 - 🔍 Curious about how digital systems work
 - ⚡ **Stay curious. Keep learning. Build. Innovate. Secure.**
